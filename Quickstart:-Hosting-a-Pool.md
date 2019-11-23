@@ -24,7 +24,7 @@ Change settings as you see fit. You will need to change the data sources. The da
 
 ## Docker Config
 
-The pool uses a docker-compose to run, however the default configuration is not likely ideal for all cases. It is **strongly** recommend to crate a `docker-compose.override.yaml` file to adjust the setting, or completely redefine the docker-compose settings. When using this docker-compose, you should always specify the service you intend to run, vs using the general `docker-compose up` for all servive. But just incase, you should also disable the original services in your override.
+The pool uses a docker-compose to run, however the default configuration is not likely ideal for all cases. It is **strongly** recommend to crate a `docker-compose.override.yaml` file to adjust the setting, or completely redefine the docker-compose settings. When using this docker-compose, you should always specify the service you intend to run, vs using the general `docker-compose up`. But just in case, you should also disable the original services in your override.
 
 Copy the example `docker-compose.override.yaml.example` to `docker-compose.override.yaml`. Customize the services as you need, and you do not need to modify the original which will cause git conflicts in your clone.
 
