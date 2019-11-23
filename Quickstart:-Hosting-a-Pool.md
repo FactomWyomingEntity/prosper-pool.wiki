@@ -20,7 +20,7 @@ echo "This copied file is ignored by the gitignore"
 cp prosper-pool.toml.example prosper-pool.toml
 ```
 
-Change all the settings, especially the data sources. The data sources can be read up on [here](https://github.com/pegnet/PegNet/wiki/Configuring-Your-DataSources). The pool uses the same style configuration, and `prosper-pool datasources --config prosper-pool.toml` can be used to review your sources. 
+Change settings as you see fit. You will need to change the data sources. The data sources can be read up on [here](https://github.com/pegnet/PegNet/wiki/Configuring-Your-DataSources). The pool uses the same style configuration, and `prosper-pool datasources --config prosper-pool.toml` can be used to review your sources. 
 
 ## Docker Config
 
