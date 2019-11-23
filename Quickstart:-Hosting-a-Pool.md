@@ -7,7 +7,7 @@ The pool is intended to be run in a docker setup, and a `docker-compose` has bee
 It is recommended to `git clone` the pool's source repository. This allows you to follow the tagged releases. If you intend to contribute source code to the pool, another document will explain how to do so. 
 
 ```
-git@github.com:FactomWyomingEntity/prosper-pool.git
+git clone git@github.com:FactomWyomingEntity/prosper-pool.git
 cd prosper-pool
 ```
 
